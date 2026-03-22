@@ -99,3 +99,8 @@ console.log("----- INVENTORY AFTER 15% DISCOUNT -----");
 myStore.inventory.forEach((product) => {
   console.log(product.toString());
 });
+
+console.log(
+  "Total inventory value after discount: $" +
+    myStore.getInventoryValue().toFixed(2)
+);
