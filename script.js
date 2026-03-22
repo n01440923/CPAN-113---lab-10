@@ -55,4 +55,13 @@ class Store {
       return total + product.getTotalValue();
     }, 0);
   }
+
+  // Finds a product by name
+  findProductByName(name) {
+    const foundProduct = this.inventory.find((product) => {
+      return product.name.toLowerCase() === name.toLowerCase();
+    });
+
+    return foundProduct || null;
+  }
 }
