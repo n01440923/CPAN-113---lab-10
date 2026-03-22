@@ -66,6 +66,8 @@ class Store {
   }
 }
 
+// -------------------- TESTING THE SYSTEM --------------------
+
 // Creating 5 products, including 2 perishable products
 const product1 = new Product("Apple", 2.5, 50);
 const product2 = new Product("Bread", 3.0, 20);
