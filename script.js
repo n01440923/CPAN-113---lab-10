@@ -94,3 +94,8 @@ console.log(
 );
 
 Product.applyDiscount(myStore.inventory, 0.15);
+
+console.log("----- INVENTORY AFTER 15% DISCOUNT -----");
+myStore.inventory.forEach((product) => {
+  console.log(product.toString());
+});
