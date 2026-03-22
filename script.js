@@ -26,3 +26,6 @@ class Product {
     });
   }
 }
+
+class PerishableProduct extends Product {
+}
