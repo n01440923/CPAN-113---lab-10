@@ -87,3 +87,8 @@ console.log("----- INVENTORY BEFORE DISCOUNT -----");
 myStore.inventory.forEach((product) => {
   console.log(product.toString());
 });
+
+console.log(
+  "Total inventory value before discount: $" +
+    myStore.getInventoryValue().toFixed(2)
+);
