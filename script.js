@@ -32,4 +32,9 @@ class PerishableProduct extends Product {
     super(name, price, quantity);
     this.expirationDate = expirationDate;
   }
+
+  // Overrides the Product method to include expiration date
+  toString() {
+    return `Product: ${this.name}, Price: $${this.price.toFixed(2)}, Quantity: ${this.quantity}, Expiration Date: ${this.expirationDate}`;
+  }
 }
