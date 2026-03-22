@@ -65,3 +65,10 @@ class Store {
     return foundProduct || null;
   }
 }
+
+// Creating 5 products, including 2 perishable products
+const product1 = new Product("Apple", 2.5, 50);
+const product2 = new Product("Bread", 3.0, 20);
+const product3 = new Product("Rice", 10.0, 15);
+const product4 = new PerishableProduct("Milk", 4.5, 10, "2026-04-01");
+const product5 = new PerishableProduct("Yogurt", 2.75, 25, "2026-03-28");
