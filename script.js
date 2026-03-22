@@ -38,3 +38,6 @@ class PerishableProduct extends Product {
     return `Product: ${this.name}, Price: $${this.price.toFixed(2)}, Quantity: ${this.quantity}, Expiration Date: ${this.expirationDate}`;
   }
 }
+
+class Store {
+}
