@@ -48,4 +48,11 @@ class Store {
   addProduct(product) {
     this.inventory.push(product);
   }
+
+  // Returns total value of all products in inventory
+  getInventoryValue() {
+    return this.inventory.reduce((total, product) => {
+      return total + product.getTotalValue();
+    }, 0);
+  }
 }
