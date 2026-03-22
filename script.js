@@ -43,4 +43,9 @@ class Store {
   constructor() {
     this.inventory = [];
   }
+
+  // Adds a product to the store inventory
+  addProduct(product) {
+    this.inventory.push(product);
+  }
 }
