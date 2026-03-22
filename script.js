@@ -92,3 +92,5 @@ console.log(
   "Total inventory value before discount: $" +
     myStore.getInventoryValue().toFixed(2)
 );
+
+Product.applyDiscount(myStore.inventory, 0.15);
