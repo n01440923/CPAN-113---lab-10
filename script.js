@@ -40,4 +40,7 @@ class PerishableProduct extends Product {
 }
 
 class Store {
+  constructor() {
+    this.inventory = [];
+  }
 }
