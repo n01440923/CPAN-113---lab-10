@@ -2,6 +2,7 @@
 // This project uses classes, inheritance, and static methods
 // to manage a store's inventory.
 
+// Base class for all products
 class Product {
   constructor(name, price, quantity) {
     this.name = name;
@@ -27,6 +28,7 @@ class Product {
   }
 }
 
+// Subclass for perishable products
 class PerishableProduct extends Product {
   constructor(name, price, quantity, expirationDate) {
     super(name, price, quantity);
@@ -39,6 +41,7 @@ class PerishableProduct extends Product {
   }
 }
 
+// Store class to manage inventory
 class Store {
   constructor() {
     this.inventory = [];
