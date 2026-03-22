@@ -75,3 +75,10 @@ const product5 = new PerishableProduct("Yogurt", 2.75, 25, "2026-03-28");
 
 // Creating a store object
 const myStore = new Store();
+
+// Adding all products to the store inventory
+myStore.addProduct(product1);
+myStore.addProduct(product2);
+myStore.addProduct(product3);
+myStore.addProduct(product4);
+myStore.addProduct(product5);
