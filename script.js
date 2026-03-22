@@ -13,4 +13,9 @@ class Product {
   getTotalValue() {
     return this.price * this.quantity;
   }
+
+  // Returns a string showing product details
+  toString() {
+    return `Product: ${this.name}, Price: $${this.price.toFixed(2)}, Quantity: ${this.quantity}`;
+  }
 }
