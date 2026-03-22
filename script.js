@@ -82,3 +82,8 @@ myStore.addProduct(product2);
 myStore.addProduct(product3);
 myStore.addProduct(product4);
 myStore.addProduct(product5);
+
+console.log("----- INVENTORY BEFORE DISCOUNT -----");
+myStore.inventory.forEach((product) => {
+  console.log(product.toString());
+});
