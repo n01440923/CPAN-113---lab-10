@@ -104,3 +104,12 @@ console.log(
   "Total inventory value after discount: $" +
     myStore.getInventoryValue().toFixed(2)
 );
+
+const searchedProduct = myStore.findProductByName("Milk");
+
+console.log("----- SEARCH RESULT -----");
+if (searchedProduct) {
+  console.log(searchedProduct.toString());
+} else {
+  console.log("Product not found.");
+}
